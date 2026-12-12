@@ -1,35 +1,42 @@
-nano ShellScripts/sysinfo.sh
-
 #!/bin/bash
 # Author: Kartik Chauhan
 # Roll Number: 2601010211
 # Purpose: Display system information
 
 echo "======================================"
-echo "       SYSTEM INFORMATION REPORT"
+echo "       SYSTEM INFORMATION"
 echo "======================================"
 
-echo "Name: Kartik Chauhan"
-echo "Roll Number: 2601010211"
-echo "Date: $(date)"
+echo "Date and Time:"
+date
 
 echo ""
-echo "---------- CPU INFORMATION ----------"
-lscpu | grep "Model name"
-lscpu | grep "^CPU(s):"
-lscpu | grep "^Core(s) per socket:"
+echo "Hostname:"
+hostname
 
 echo ""
-echo "---------- MEMORY INFORMATION ----------"
-free -h | awk 'NR==2 {print "Total Memory: " $2 "\nUsed Memory: " $3}'
+echo "Operating System:"
+uname -o
 
 echo ""
-echo "---------- TOP 3 PROCESSES BY CPU ----------"
-ps -eo pid,comm,%cpu --sort=-%cpu | head -4
+echo "Kernel Version:"
+uname -r
 
 echo ""
-echo "Report generated successfully."
+echo "System Architecture:"
+uname -m
+
+echo ""
+echo "Uptime:"
+uptime -p
+
+echo ""
+echo "Memory Usage:"
+free -h
+
+echo ""
+echo "Disk Usage:"
+df -h /
+
+echo ""
 echo "======================================"
-
-
-
