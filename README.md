@@ -34,6 +34,12 @@ Retrieved public GitHub profile information and generated a JSON summary using j
 ### 4. Personal Portfolio
 Created a personal portfolio website using HTML and CSS.
 
+## Live Portfolio
+
+Visit my portfolio:
+https://devoloperportfolio.netlify.app/
+
+
 ## Screenshots
 
 ### Portfolio Screenshot 1
